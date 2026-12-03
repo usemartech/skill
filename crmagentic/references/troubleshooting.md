@@ -5,6 +5,7 @@ What a refusal means, and what to do next. Tell the person what happened in plai
 - Build a form: references/troubleshooting/build-a-form.md
 - Build a landing page: references/troubleshooting/build-a-landing-page.md
 - Draft an email: references/troubleshooting/draft-an-email.md
+- Make a custom block: references/troubleshooting/make-a-custom-block.md
 - Find and move contacts and deals: references/troubleshooting/find-and-move-records.md
 - Build a list: references/troubleshooting/build-a-list.md
 - Build a workflow: references/troubleshooting/build-a-workflow.md
@@ -15,3 +16,4 @@ What a refusal means, and what to do next. Tell the person what happened in plai
 - Research a contact or company: references/troubleshooting/research-a-contact-or-company.md
 - Do design work handed to you: references/troubleshooting/do-design-work.md
 - Check how things are going: references/troubleshooting/check-how-things-are-going.md
+- Read Xero invoices and payments: references/troubleshooting/read-xero-invoices.md

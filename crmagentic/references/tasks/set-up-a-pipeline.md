@@ -2,7 +2,7 @@
 
 From the user guide: Pipelines and stages with your AI client; The pipeline.
 
-You ask your AI client to set up the pipelines that your deals move through: make a pipeline, add and change its stages, and put a pipeline or a stage that you no longer use in the trash. Your AI client works on the same pipelines that you see on the board in **Core CRM** → **Pipeline**.
+You ask your AI client to set up the pipelines that your deals move through: make a pipeline, add and change its stages, and put a pipeline or a stage that you no longer use in the trash. Your AI client works on the same pipelines that you see on the board in **Deals → Open deals** (/pipeline).
 
 ## Before you start
 
@@ -23,11 +23,13 @@ Example request: *Make a pipeline called Partnerships with the stages Intro, Pro
 
 ## The person does in the app
 
-### The pipeline — **Core CRM → Pipeline** (/pipeline)
-1. In the sidebar, select **Core CRM → Pipeline** (/pipeline).
-2. To see another pipeline, choose it in **Pipeline**.
-3. To move a deal, drag its card to another column.
-4. On a card in the Lead column, select **Qualify** to move the deal to Qualified.
-5. To close a deal, drag it to the Won or Lost column.
+### The pipeline
+1. Select **Deals → Open deals** (/pipeline).
+2. To add a lead, select **New lead**.
+3. To see another pipeline, choose it in **Pipeline**.
+4. To move a deal, drag its card to another column.
+5. On a card in the Lead column, select **Qualify** to move the deal to Qualified.
+6. To close a deal, drag it to the Won or Lost column.
+7. An admin sets how many days an open deal may stay in one stage before it shows under **Needs attention** on the dashboard.
 
 If a tool refuses, read references/troubleshooting/set-up-a-pipeline.md.

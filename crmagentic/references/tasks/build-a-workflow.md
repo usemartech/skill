@@ -2,7 +2,7 @@
 
 From the user guide: Build a workflow with your AI client; Save a view with your AI client; Set up fields, tags and snippets with your AI client; Follow up after someone registers.
 
-You ask your AI client to build a workflow as a draft, change it, undo a change, read the draft in the app, and set it live yourself. Your AI client builds the same workflow that you open in **Workflows**, under **Marketing & automation** in the sidebar, but it never sets a workflow live. You ask your AI client to save a view of your contacts, companies or deals, share it with your team, change it, undo a change, and put it in the trash. A saved view is the list that a workflow watches, so your AI client can make the list before it builds the workflow. You ask your AI client to set up what a workflow uses: a custom field such as an event date, the tags on contacts, and snippets, short lists of actions that a workflow runs.
+You ask your AI client to build a workflow as a draft, change it, undo a change, read the draft in the app, and set it live yourself. Your AI client builds the same workflow that you open in **More → Automation → Workflows** (/settings/workflows), but it never sets a workflow live. You ask your AI client to save a view of your contacts, companies or deals, share it with your team, change it, undo a change, and put it in the trash. A saved view is the list that a workflow watches, so your AI client can make the list before it builds the workflow. You ask your AI client to set up what a workflow uses: a custom field such as an event date, the tags on contacts, and snippets, short lists of actions that a workflow runs.
 
 ## Before you start
 
@@ -15,7 +15,7 @@ You ask your AI client to build a workflow as a draft, change it, undo a change,
 ## AI does through MCP
 
 1. Ask what workflows you have. Tools: `crm_workflow_list`, `crm_workflow_get`.
-2. Ask what a workflow can do. Tools: `crm_workflow_node_catalog`, `crm_list_list`, `crm_list_create`, `crm_view_list`, `crm_view_create`.
+2. Ask what a workflow can do. Tools: `crm_workflow_node_catalog`, `crm_list_list`, `crm_list_create`, `crm_list_usage`, `crm_view_list`, `crm_view_create`.
 3. Ask for a new workflow. Tools: `crm_workflow_create_from_template`, `crm_workflow_create`.
 4. Ask what still stops the workflow. Tools: `crm_workflow_check`.
 5. Ask for a change. Tools: `crm_workflow_update`.
@@ -49,10 +49,10 @@ Example request: *Add a date field called Event date to contacts, then build the
 ## The person does in the app
 
 - Read the draft in the app. Open the workflow in **Workflows**, look at each step, and choose an email where a step still says **Choose an email**, and a list where the trigger still says **Choose the list this trigger watches**.
-- Set the workflow live yourself. Select **Save**, then **Set live**. Your AI client cannot set a workflow live, pause it, or start a run.
+- Set the workflow live yourself, once it is approved if review is on. Select **Save**, then **Set live**. Your AI client cannot set a workflow live, pause it, or start a run.
 - Share the view when a workflow will watch it. Ask your AI client to set the view to **WORKSPACE**, so your team can see which records the workflow counts. A view counts the records that you can see.
 
-### Follow up after someone registers — **Marketing & automation → Workflows** (/settings/workflows)
+### Follow up after someone registers — **More → Automation → Workflows** (/settings/workflows)
 
 If a tool refuses, read references/troubleshooting/build-a-workflow.md.
 

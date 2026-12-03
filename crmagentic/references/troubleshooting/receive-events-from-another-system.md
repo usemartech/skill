@@ -10,4 +10,4 @@ What a refusal means, and what to do next. Tell the person what happened in plai
 - **The refusal is unsupported_type, too_large or bad_json.** The body is not sent as JSON, is over 256 KB, or is not a JSON object. Change what the other system sends.
 - **The refusal is address_not_allowed.** The other system sends from an address that is not on the webhook's allow-list. Add its address to the list, or empty the list.
 - **The workflow says Choose the incoming webhook this trigger listens to.** The trigger has no webhook yet. Name the webhook to your AI client, or choose it in the builder.
-- **Your AI client says to turn the webhook off first.** It is on. Turn it off in **Settings → Webhooks → Incoming** (/settings/webhooks), and ask again.
+- **Your AI client says to turn the webhook off first.** It is on. Turn it off in **Webhooks** (/settings/webhooks), on the **Incoming** tab, and ask again.

@@ -20,39 +20,43 @@ You ask your AI client to make a list in **Lists & segments**, add people to it 
    - The list belongs to you, and only you see it until you share it.
 3. Add people to a static list, or take them off. Tools: `crm_list_add_members`, `crm_list_remove_members`.
    - A dynamic list takes its members from its rules, so your AI client adds people to a static list only.
-4. Ask for a change. Tools: `crm_list_update`.
+4. Before a change, ask what uses the list. Tools: `crm_list_usage`.
+   - It reads only a list that you may read.
+5. Ask for a change. Tools: `crm_list_update`.
    - Only the person who owns a list can change it.
-5. Undo a change. Tools: `crm_list_restore_values`.
-6. Ask your AI client to remove a list that you do not need. Tools: `crm_list_archive`, `crm_list_restore`.
+6. Undo a change. Tools: `crm_list_restore_values`.
+7. Ask your AI client to remove a list that you do not need. Tools: `crm_list_archive`, `crm_list_restore`.
    - Your AI client cannot put a list in the trash while a scheduled campaign sends to it, or while a live workflow watches it or reads it.
-7. Ask for a lead scoring rule. Tools: `crm_score_rule_create`, `crm_score_rule_update`, `crm_score_rule_list`, `crm_score_rule_get`.
-8. Ask for a website to track. Tools: `crm_tracking_site_create`, `crm_tracking_site_update`, `crm_tracking_site_list`, `crm_tracking_site_get`.
-9. Ask for a dynamic content block. Tools: `crm_tracked_content_create`, `crm_tracked_content_update`, `crm_tracked_content_list`, `crm_tracked_content_get`.
-10. Undo a change. Tools: `crm_score_rule_restore_values`, `crm_tracking_site_restore_values`, `crm_tracked_content_restore_values`.
-11. Ask your AI client to remove what you do not need. Tools: `crm_score_rule_archive`, `crm_tracking_site_archive`, `crm_tracked_content_archive`, `crm_score_rule_restore`, `crm_tracking_site_restore`, `crm_tracked_content_restore`.
+8. Ask for a lead scoring rule. Tools: `crm_score_rule_create`, `crm_score_rule_update`, `crm_score_rule_list`, `crm_score_rule_get`.
+9. Ask for a website to track. Tools: `crm_tracking_site_create`, `crm_tracking_site_update`, `crm_tracking_site_list`, `crm_tracking_site_get`.
+10. Ask for a dynamic content block. Tools: `crm_tracked_content_create`, `crm_tracked_content_update`, `crm_tracked_content_list`, `crm_tracked_content_get`.
+11. Undo a change. Tools: `crm_score_rule_restore_values`, `crm_tracking_site_restore_values`, `crm_tracked_content_restore_values`.
+12. Ask your AI client to remove what you do not need. Tools: `crm_score_rule_archive`, `crm_tracking_site_archive`, `crm_tracked_content_archive`, `crm_score_rule_restore`, `crm_tracking_site_restore`, `crm_tracked_content_restore`.
 
 Example request: *Make a list called Webinar guests and add the contacts who registered for the webinar.*
 Example request: *Add an engagement rule that gives 10 points for each chatbot conversation, up to 30 points.*
 
 ## The person does in the app
 
-### Lists you fill by hand — **Core CRM → Lists & segments** (/lists)
-1. In the sidebar, select **Core CRM → Lists & segments** (/lists).
+### Lists you fill by hand
+1. Select **People → Segments** (/lists).
 2. Select **New list**.
 3. The app opens your new list.
 4. Select **Add contacts**.
 5. To take a record off the list, select **Remove** on its row.
+6. If you are the Owner or an Admin, tick **Tell me on the dashboard when it has people** in the **Dashboard** card of the list, write a sentence if you want, then select **Save**.
 
-### Build a dynamic list — **Core CRM → Lists & segments** (/lists)
-1. In the sidebar, select **Core CRM → Lists & segments** (/lists), then select **New dynamic list**.
+### Build a dynamic list
+1. Select **People → Segments** (/lists), then select **New dynamic list**.
 2. Enter a **Name**, for example *Registered through a landing page*.
 3. Build the rule from its three parts.
 4. To leave people out, use **is not** as the test.
 5. Select **Share with everyone** if your team should see the segment, then select **Create**.
 6. To change the rules later, select **Filters** in the **Definition** card.
 7. You can also start from the **Contacts** page.
+8. If you are the Owner or an Admin, the list page has a **Dashboard** card.
 
-### Lead scoring — **Settings → Lead scoring** (/settings/scoring)
+### Lead scoring — **More → Selling and people → Lead scoring** (/settings/scoring)
 1. Go to **Settings**, then **Lead scoring**.
 2. To move the ranges, change **Warm from** and **Hot from**, then select **Save ranges**.
 3. Scroll down to the rules.
@@ -61,7 +65,7 @@ Example request: *Add an engagement rule that gives 10 points for each chatbot c
 6. To stop a rule for a while, switch it off in the **State** column.
 7. The rules that you moved to the trash show under **Trash**.
 
-### Dynamic content — **Marketing & automation → Dynamic content** (/marketing/content)
+### Dynamic content — **More → Automation → Personalised content** (/marketing/content)
 1. Press ⌘ K (Ctrl K on Windows), or select **Go to…** at the top of the sidebar.
 2. To make a block, select **New block**.
 3. Under **Default**, change the **Text** if you need to.

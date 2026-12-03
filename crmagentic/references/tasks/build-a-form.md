@@ -11,8 +11,9 @@ You ask your AI client to build a form with the questions you want, check the dr
 ## AI does through MCP
 
 1. Ask what forms you have. Tools: `crm_form_list`, `crm_form_get`.
-2. Ask for a new form. Tools: `crm_form_create`.
+2. Ask for a new form. Tools: `crm_form_create`, `crm_field_list`.
    - Only an email question can fill in the email address.
+   - The email address is never replaced.
 3. Ask for changes. Tools: `crm_form_set_fields`, `crm_form_update`.
    - To change only the texts or the confirmation email, `crm_form_update` changes the title, introduction, button text, thank-you message and the email template that each person gets after they send the form.
    - It never changes the questions, so it works on a live form that has responses too.
@@ -28,8 +29,8 @@ Example request: *Build a registration form for our open day with first name, em
 
 - Check the draft in the app. Open the form in **Forms** and look at it in the builder before it goes live.
 
-### Build a form — **Marketing & automation → Forms** (/forms)
-1. In the sidebar, select **Marketing & automation → Forms** (/forms).
+### Build a form
+1. Select **Pages and forms → Forms** (/forms).
 2. Select **New form**.
 3. The form opens on its **Build** tab.
 4. Select the **Settings** tab.

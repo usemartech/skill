@@ -2,7 +2,7 @@
 
 From the user guide: Brief the other system's developer with your AI client.
 
-Someone else builds or changes the system that sends events to your incoming webhook, such as the developer of your billing system. You ask your AI client for the brief that tells them what to send. The CRM makes the brief from the webhook's own settings and rules, so it is the same brief as **Copy for your developer** in **Settings** → **Webhooks** → **Incoming**. Connect another system shows what every brief holds.
+Someone else builds or changes the system that sends events to your incoming webhook, such as the developer of your billing system. You ask your AI client for the brief that tells them what to send. The CRM makes the brief from the webhook's own settings and rules, so it is the same brief as **Copy for your developer** in **More → Technical → Webhooks** (/settings/webhooks), on the **Incoming** tab. Connect another system shows what every brief holds.
 
 ## Before you start
 

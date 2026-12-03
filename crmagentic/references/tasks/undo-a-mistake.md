@@ -12,6 +12,7 @@ Every change made through MCP has a way back. Find the job below, and use the to
 - Build a workflow with your AI client: `crm_workflow_list_revisions`, `crm_workflow_restore_revision`, `crm_workflow_restore`.
 - Draft a campaign with your AI client: `crm_email_campaign_restore_values`, `crm_email_campaign_restore`.
 - Find and update records: `crm_task_restore`, `crm_note_restore`, `crm_contact_restore`, `crm_company_restore`, `crm_deal_restore`, `crm_contact_restore_values`, `crm_company_restore_values`, `crm_deal_restore_values`, `crm_task_restore_values`, `crm_note_restore_values`.
+- Make a custom block with your AI client: `crm_custom_block_restore`.
 - Sources and the content calendar with your AI client: `crm_source_restore_values`, `crm_calendar_entry_restore_values`, `crm_source_restore`, `crm_calendar_entry_restore`.
 - Products and personas with your AI client: `crm_product_restore_values`, `crm_persona_restore_values`, `crm_product_restore`, `crm_persona_restore`.
 - Receive events from another system with AI: `crm_inbound_webhook_restore_values`, `crm_inbound_webhook_restore`, `crm_inbound_webhook_rule_restore`.
@@ -26,9 +27,9 @@ Every change made through MCP has a way back. Find the job below, and use the to
 
 ## The person does in the app
 
-### Restore from the trash — **Settings → Trash** (/settings/trash)
+### Restore from the trash
 1. To delete a contact, open their record and select **Archive**.
-2. To see what is in the trash, go to **Settings** and, select **Data model → Trash** (/settings/trash).
+2. To see what is in the trash, go to **Settings** and, select **More → Settings and team → Recently deleted** (/settings/trash).
 3. To put a record back, select **Restore** in its row.
 4. An admin can remove a contact, a company or a deal for ever.
 
