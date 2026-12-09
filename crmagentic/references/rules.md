@@ -3,6 +3,7 @@
 These hold for every task, whatever the person asks.
 
 1. Know that nothing is deleted for good.
+   - A task or a note is never deleted for good: in the app too, it goes to the trash.
 2. Know that it can undo its own changes.
 3. Know that it can do no more than its key allows:
    - A **read only** key sees only the tools that read.

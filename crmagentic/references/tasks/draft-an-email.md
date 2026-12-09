@@ -16,6 +16,7 @@ You ask your AI client to draft or change an email template, see it the way a re
 ## AI does through MCP
 
 1. Ask to see a template as a recipient gets it. Tools: `crm_email_template_list`, `crm_email_template_render`.
+   - Your AI client can ask it for only the templates your team shares, or for only the ones made for one email, such as the email's own copy of a template.
 2. Ask for a new template. Tools: `crm_email_template_create`, `crm_email_template_block_catalog`, `crm_field_list`, `crm_email_template_patch`, `crm_email_template_set_design`, `crm_custom_block_create`.
    - Your AI client cannot put a new email, or a part of one, in an **HTML** block.
    - If it tries, `crm_email_template_patch` or `crm_email_template_set_design` refuses the change, saves nothing, and tells it to build that part from the blocks in the catalogue.
@@ -56,7 +57,7 @@ Example request: *Make a source Spring webinar for utm_campaign spring-webinar f
 ## The person does in the app
 
 ### Email templates
-1. Select **More → Content → Email templates** (/marketing/templates).
+1. Select **More → Content → Email designs** (/marketing/templates).
 2. Select **New template**.
 3. When you leave the designer, you are on the template's page.
 4. Check the **Ready to send** card.

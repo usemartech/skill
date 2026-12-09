@@ -20,7 +20,7 @@ More of the screen map. references/ui-map.md says how to read a line.
 - **More → Automation → Personalised content** (/marketing/content) (Classic: Marketing & automation → Dynamic content): Dynamic content. Full steps: https://crmagentic-manual.web.app/marketer/content/dynamic-content/
 
 ## More: Content
-- **More → Content → Email templates** (/marketing/templates) (Classic: Marketing & automation → Email templates): Write an email template with the AI assistant. Full steps: https://crmagentic-manual.web.app/marketer/ai-assistant/write-an-email-template/
+- **More → Content → Email designs** (/marketing/templates) (Classic: Marketing & automation → Email templates): Write an email template with the AI assistant. Full steps: https://crmagentic-manual.web.app/marketer/ai-assistant/write-an-email-template/
 - **More → Content → Saved blocks** (/marketing/custom-blocks) (Classic: Marketing & automation → Custom blocks): A workspace focused on marketing. Full steps: https://crmagentic-manual.web.app/marketer/getting-started/a-workspace-focused-on-marketing/
 - **More → Content → Content calendar** (/marketing/calendar) (Classic: Marketing & automation → Content calendar): Content calendar. Full steps: https://crmagentic-manual.web.app/marketer/content/content-calendar/
 - **More → Content → Files** (/media) (Classic: Marketing & automation → Media library): Media library. Full steps: https://crmagentic-manual.web.app/marketer/content/media-library/

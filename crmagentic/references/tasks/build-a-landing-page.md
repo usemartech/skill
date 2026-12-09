@@ -7,6 +7,7 @@ You ask your AI client to draft a landing page from the blocks the designer has,
 ## Before you start
 
 - Connect your AI client with a **read + write** key.
+- A page made from a template in the app starts with your business's own header and footer.
 - Know what the page is for and what visitors should do on it, such as sign up for an event.
 - Your AI client needs an admin's **read + write** key to change a funnel, a post or a chatbot.
 - Have the landing pages of the funnel ready.
@@ -17,13 +18,13 @@ You ask your AI client to draft a landing page from the blocks the designer has,
 1. Ask what a page can hold. Tools: `crm_page_block_catalog`.
 2. Ask for a draft. Tools: `crm_page_create`, `crm_page_patch`, `crm_page_preview`, `crm_page_update`.
 3. When no block fits a section, such as an agenda or a timeline, ask your AI client to use a custom block. Tools: `crm_page_block_catalog`, `crm_page_patch`.
-4. Ask for changes. Tools: `crm_page_patch`, `crm_page_get`, `crm_page_get_design`, `crm_page_set_design`, `crm_page_update`, `crm_page_block_catalog`.
+4. Ask for changes. Tools: `crm_page_patch`, `crm_page_get`, `crm_page_get_design`, `crm_page_set_design`, `crm_page_update`, `crm_page_block_catalog`, `crm_custom_block_create`.
    - To change the colours of one block only, such as *make the Hero button white* or *make the FAQ a dark section*, ask for that block's colours.
    - Ask for the page theme only when the whole page should change.
 5. To use your own images, upload them to the Media library first. Tools: `crm_media_list`, `crm_media_upload`, `crm_media_archive`, `crm_media_restore`, `crm_media_update`, `crm_media_restore_values`, `crm_media_folder_list`, `crm_media_folder_create`, `crm_media_folder_rename`, `crm_media_folder_remove`.
    - A file that is larger than 25 MB is refused.
    - A file that a published page or a sent email shows cannot go to the trash: take the page offline or take the image out of it first.
-6. Ask your AI client to publish. Tools: `crm_page_publish`, `crm_page_unpublish`.
+6. Ask your AI client to publish. Tools: `crm_page_publish`, `crm_page_patch`, `crm_page_unpublish`.
 7. To go back to an earlier version, ask your AI client. Tools: `crm_design_revision_list`, `crm_design_revision_get`, `crm_design_revision_restore`, `crm_page_list_revisions`, `crm_page_restore_revision`.
 8. Ask your AI client to tidy up. Tools: `crm_page_list`, `crm_page_archive`, `crm_page_restore`, `crm_page_unpublish`.
    - A published page cannot go to the trash: your AI client takes it offline with `crm_page_unpublish` first, so it asks you before.

@@ -16,7 +16,7 @@ You ask your AI client to build a workflow as a draft, change it, undo a change,
 
 1. Ask what workflows you have. Tools: `crm_workflow_list`, `crm_workflow_get`.
 2. Ask what a workflow can do. Tools: `crm_workflow_node_catalog`, `crm_list_list`, `crm_list_create`, `crm_list_usage`, `crm_view_list`, `crm_view_create`.
-3. Ask for a new workflow. Tools: `crm_workflow_create_from_template`, `crm_workflow_create`.
+3. Ask for a new workflow. Tools: `crm_workflow_create_from_template`, `crm_source_list`, `crm_workflow_create`.
 4. Ask what still stops the workflow. Tools: `crm_workflow_check`.
 5. Ask for a change. Tools: `crm_workflow_update`.
    - Your AI client cannot change a live workflow.

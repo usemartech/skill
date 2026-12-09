@@ -11,7 +11,7 @@ You give your AI client a piece of work on a landing page or an email template, 
 
 ## AI does through MCP
 
-1. Add the work item. Tools: `crm_design_work_create`.
+1. Add the work item. Tools: `crm_design_work_create`, `crm_page_publish`.
 2. Ask your AI client for its work. Tools: `crm_design_work_list`.
 3. Let it do the work. Tools: `crm_design_work_claim`, `crm_design_work_complete`.
 4. To stop a piece of work, ask your AI client to cancel it with `crm_design_work_cancel`. Tools: `crm_design_work_cancel`.

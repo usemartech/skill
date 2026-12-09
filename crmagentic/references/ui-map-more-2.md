@@ -9,14 +9,14 @@ More of the screen map. references/ui-map.md says how to read a line.
 - **More → Settings and team → Your business** (/settings/workspace) (Classic: Settings → Workspace): Consent. Full steps: https://crmagentic-manual.web.app/marketer/contacts/consent/
 - **More → Settings and team → Modules** (/settings/modules) (Classic: Settings → Modules): Show and hide modules. Full steps: https://crmagentic-manual.web.app/marketer/getting-started/show-and-hide-modules/
 - **More → Settings and team → Package and credits** (/settings/package) (Classic: Settings → Package): Your package and credits. Full steps: https://crmagentic-manual.web.app/marketer/getting-started/your-package-and-credits/
-- **More → Settings and team → Team** (/settings/users) (Classic: Settings → Users)
+- **More → Settings and team → Team** (/settings/users) (Classic: Settings → Users): Decide what each person sees and can do. Full steps: https://crmagentic-manual.web.app/marketer/getting-started/decide-what-each-person-sees-and-can-do/
 - **More → Settings and team → Roles** (/settings/roles) (Classic: Settings → Roles): Follow what is billed and paid. Full steps: https://crmagentic-manual.web.app/marketer/sales/follow-what-is-billed-and-paid/
 - **More → Settings and team → Who reports to whom** (/settings/hierarchy) (Classic: Settings → Hierarchy): Set up the hierarchy. Full steps: https://crmagentic-manual.web.app/marketer/getting-started/set-up-the-hierarchy/
 - **More → Settings and team → Currencies** (/settings/currencies) (Classic: Settings → Currencies)
-- **More → Settings and team → Deal stages** (/settings/pipelines) (Classic: Settings → Pipelines): Plan what to invoice and when. Full steps: https://crmagentic-manual.web.app/marketer/sales/plan-what-to-invoice/
+- **More → Settings and team → Pipelines and stages** (/settings/pipelines) (Classic: Settings → Pipelines): The words each look uses. Full steps: https://crmagentic-manual.web.app/marketer/getting-started/the-words-each-look-uses/
 - **More → Settings and team → Tags** (/settings/tags) (Classic: Settings → Tags): Tags. Full steps: https://crmagentic-manual.web.app/marketer/segments/tags/
 - **More → Settings and team → Sign-in rules** (/settings/sign-in) (Classic: Settings → Sign-in)
-- **More → Settings and team → Change history** (/settings/audit) (Classic: Settings → Audit log)
+- **More → Settings and team → Change history** (/settings/audit) (Classic: Settings → Audit log): Decide what each person sees and can do. Full steps: https://crmagentic-manual.web.app/marketer/getting-started/decide-what-each-person-sees-and-can-do/
 - **More → Settings and team → Duplicates** (/settings/duplicates) (Classic: Settings → Duplicates): When someone registers again. Full steps: https://crmagentic-manual.web.app/marketer/contacts/when-someone-registers-again/
 - **More → Settings and team → Recently deleted** (/settings/trash) (Classic: Settings → Trash): Restore from the trash. Full steps: https://crmagentic-manual.web.app/marketer/contacts/restore-from-the-trash/
 - **More → Settings and team → Your own kinds of record** (/settings/objects) (Classic: Settings → Custom objects): Modules your AI client reads
@@ -41,5 +41,3 @@ More of the screen map. references/ui-map.md says how to read a line.
 - **More → Technical → Mail server** (/settings/outgoing-mail) (Classic: Settings → Outgoing mail)
 - **More → Technical → Workspaces** (/settings/workspaces) (Classic: Settings → Workspaces)
 - **More → Technical → Credit rates** (/settings/workspaces/credit-rates) (Classic: Settings → Credit rates)
-- **More → Technical → Packages** (/settings/workspaces/packages) (Classic: Settings → Packages)
-- **More → Technical → Coupons** (/settings/workspaces/coupons) (Classic: Settings → Coupons)

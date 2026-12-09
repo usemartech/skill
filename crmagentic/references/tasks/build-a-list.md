@@ -8,6 +8,7 @@ You ask your AI client to make a list in **Lists & segments**, add people to it 
 
 - Your AI client needs a **read + write** key.
 - To read who is on a list of contacts, you need access to contacts.
+- To steer the ready-made segments that the assistant suggests, your key must belong to an Owner or an Admin, and the assistant must be on for your workspace.
 - Your AI client needs an admin's **read + write** key to change a rule, a website or a block.
 - Know what makes a contact worth a call.
 - To show a block to some people only, have the contact list ready.
@@ -27,11 +28,15 @@ You ask your AI client to make a list in **Lists & segments**, add people to it 
 6. Undo a change. Tools: `crm_list_restore_values`.
 7. Ask your AI client to remove a list that you do not need. Tools: `crm_list_archive`, `crm_list_restore`.
    - Your AI client cannot put a list in the trash while a scheduled campaign sends to it, or while a live workflow watches it or reads it.
-8. Ask for a lead scoring rule. Tools: `crm_score_rule_create`, `crm_score_rule_update`, `crm_score_rule_list`, `crm_score_rule_get`.
-9. Ask for a website to track. Tools: `crm_tracking_site_create`, `crm_tracking_site_update`, `crm_tracking_site_list`, `crm_tracking_site_get`.
-10. Ask for a dynamic content block. Tools: `crm_tracked_content_create`, `crm_tracked_content_update`, `crm_tracked_content_list`, `crm_tracked_content_get`.
-11. Undo a change. Tools: `crm_score_rule_restore_values`, `crm_tracking_site_restore_values`, `crm_tracked_content_restore_values`.
-12. Ask your AI client to remove what you do not need. Tools: `crm_score_rule_archive`, `crm_tracking_site_archive`, `crm_tracked_content_archive`, `crm_score_rule_restore`, `crm_tracking_site_restore`, `crm_tracked_content_restore`.
+8. As an Owner or an Admin, ask what steers the ready-made segments that the assistant suggests. Tools: `crm_list_segment_direction_get`.
+9. `crm_list_segment_direction_set` sets the direction, up to 2,000 characters, or clears it. Tools: `crm_list_segment_direction_set`.
+10. `crm_list_segment_suggestions_refresh` asks the assistant for new suggestions: one call to the model, from the assistant's budget or your package's credits. Tools: `crm_list_segment_suggestions_refresh`.
+   - They replace the earlier ones, which cannot be brought back.
+11. Ask for a lead scoring rule. Tools: `crm_score_rule_create`, `crm_score_rule_update`, `crm_score_rule_list`, `crm_score_rule_get`.
+12. Ask for a website to track. Tools: `crm_tracking_site_create`, `crm_tracking_site_update`, `crm_tracking_site_list`, `crm_tracking_site_get`.
+13. Ask for a dynamic content block. Tools: `crm_tracked_content_create`, `crm_tracked_content_update`, `crm_tracked_content_list`, `crm_tracked_content_get`.
+14. Undo a change. Tools: `crm_score_rule_restore_values`, `crm_tracking_site_restore_values`, `crm_tracked_content_restore_values`.
+15. Ask your AI client to remove what you do not need. Tools: `crm_score_rule_archive`, `crm_tracking_site_archive`, `crm_tracked_content_archive`, `crm_score_rule_restore`, `crm_tracking_site_restore`, `crm_tracked_content_restore`.
 
 Example request: *Make a list called Webinar guests and add the contacts who registered for the webinar.*
 Example request: *Add an engagement rule that gives 10 points for each chatbot conversation, up to 30 points.*
