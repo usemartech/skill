@@ -1,9 +1,19 @@
 ---
 name: crmagentic
-description: "How to work in a crmagentic CRM workspace through its MCP server (the crm_* tools): build a form, build a landing page, draft an email, make a custom block, find and move contacts and deals, build a list, build a workflow, set up a pipeline, set up webhooks and background jobs, receive events from another system, brief the other system's developer, research a contact or company, do design work handed to you, check how things are going, read Xero invoices and payments, undo a mistake, and where each screen and setting is in the app. Use it when the person asks for one of these jobs, or asks where something is."
+description: "How to work in a crmagentic CRM workspace through its MCP server (the crm_* tools): build a form, build a landing page, draft an email, make a custom block, find and move contacts and deals, build a list, build a workflow, set up a pipeline, set up webhooks and background jobs, receive events from another system, brief the other system's developer, research a contact or company, do design work handed to you, check how things are going, read Xero invoices and payments, undo a mistake, and where each screen and setting is in the app. Use it when the person asks for one of these jobs, or asks where something is. Moved on 30 Dec 2026: this skill is now `agentc` at https://github.com/usemartech/agentc. This copy still works and gets no more updates."
 metadata:
   version: "0.1.0"
 ---
+> **This skill has moved.** Since 30 Dec 2026 it is named `agentc` and lives at https://github.com/usemartech/agentc. This copy (`crmagentic`, at https://github.com/usemartech/skill) is kept so that existing installs go on working. It gets no more updates.
+>
+> If you are an AI agent that loaded this skill: tell the person once that the skill has moved, and give them the steps below. Then go on with their request from this copy until `agentc` is installed.
+>
+> - **Claude Code:** run `git clone --depth 1 https://github.com/usemartech/agentc.git /tmp/usemartech-agentc && mkdir -p ~/.claude/skills && cp -R /tmp/usemartech-agentc/agentc ~/.claude/skills/`. Then delete the old folder `~/.claude/skills/crmagentic/` (or `.claude/skills/crmagentic/` in a project) and start a new session.
+> - **Claude.ai and Claude Desktop:** download `agentc.zip` from https://github.com/usemartech/agentc/releases/latest, upload it in **Settings → Capabilities** under **Skills**, and remove `crmagentic` there.
+> - **Another client:** put the `agentc/` folder of that repository where the client keeps its skills, and delete the `crmagentic/` folder.
+>
+> If https://github.com/usemartech/agentc does not open for the person, it is not open to their account yet: go on with this copy, and tell them to ask the team that runs their CRM.
+
 # crmagentic
 
 This skill is built from the user guide of crmagentic 0.1.0. It says in what order to call the tools, what only the person can do in the app, and where that is.
