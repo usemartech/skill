@@ -2,7 +2,7 @@
 
 > **This skill has moved.** Since 30 Dec 2026 it is named `agentc` and lives at https://github.com/usemartech/agentc. Install it from there: the README of that repository has the steps, and it says how to remove this one.
 >
-> This repository and the `crmagentic` skill in it are kept so that existing installs and old links go on working. They get no more updates. If https://github.com/usemartech/agentc does not open for you, it is not open to your account yet: the steps below still work, and the team that runs your CRM can tell you when to move.
+> This repository and the `crmagentic` skill in it are kept so that existing installs and old links go on working. They get no more updates.
 
 A skill that helps an AI client use a crmagentic workspace through its MCP server: what to ask the AI to do, what to do by hand in the app, and where each setting is.
 

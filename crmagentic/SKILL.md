@@ -11,8 +11,6 @@ metadata:
 > - **Claude Code:** run `git clone --depth 1 https://github.com/usemartech/agentc.git /tmp/usemartech-agentc && mkdir -p ~/.claude/skills && cp -R /tmp/usemartech-agentc/agentc ~/.claude/skills/`. Then delete the old folder `~/.claude/skills/crmagentic/` (or `.claude/skills/crmagentic/` in a project) and start a new session.
 > - **Claude.ai and Claude Desktop:** download `agentc.zip` from https://github.com/usemartech/agentc/releases/latest, upload it in **Settings → Capabilities** under **Skills**, and remove `crmagentic` there.
 > - **Another client:** put the `agentc/` folder of that repository where the client keeps its skills, and delete the `crmagentic/` folder.
->
-> If https://github.com/usemartech/agentc does not open for the person, it is not open to their account yet: go on with this copy, and tell them to ask the team that runs their CRM.
 
 # crmagentic
 
